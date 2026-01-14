@@ -1,0 +1,9 @@
+Rapport – Lab 3 : Requêtes SQL sur la bibliothèque
+
+Dans ce TP, nous avons utilisé différentes commandes SELECT pour interroger la base bibliotheque. Le filtrage avec WHERE permet de récupérer uniquement les enregistrements répondant à certains critères (ex. : ouvrages disponibles, abonnés Gmail). Les opérateurs de comparaison (=, <, >, BETWEEN) et logiques (AND, OR, NOT) permettent de combiner plusieurs conditions pour affiner la recherche.
+
+L’utilisation de LIKE avec % et _ permet des recherches par motifs, tandis que IN et BETWEEN facilitent le filtrage sur des ensembles ou des intervalles. La gestion des valeurs NULL permet d’identifier les emprunts en cours ou terminés.
+
+Le tri (ORDER BY) et la pagination (LIMIT … OFFSET …) sont utiles pour présenter les résultats de manière organisée et pour travailler avec de grandes tables. Les index sur certaines colonnes accélèrent ces requêtes et améliorent les performances.
+
+Enfin, les exercices pratiques permettent de combiner filtrage, tri et fonctions comme DATEDIFF pour répondre à des besoins métier concrets : identifier les emprunts longs, lister des abonnés spécifiques, ou récupérer les ouvrages les plus récents. L’ensemble illustre la puissance et la flexibilité du SQL pour manipuler des données relationnelles de manière sécurisée et efficace.
